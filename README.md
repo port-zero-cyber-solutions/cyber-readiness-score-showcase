@@ -9,6 +9,8 @@ Developed by PORT::ZERO Cyber Solutions, LLC
 
 [PORT::ZERO Cyber Solutions](https://portzerocyber.com)
 
+[Explore the Cyber Readiness Score](https://portzerocyber.com/cyber-readiness-score)
+
 ---
 
 ## Product Overview
